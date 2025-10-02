@@ -1,0 +1,221 @@
+@import "../../../public/styles_props.scss";
+.parent_wrapper {
+  background-color: map-get($colors, background_color_B);
+  height: 100%;
+  min-height: 100vh;
+  .wrapper {
+    padding: 0px map-get($padding, xxx_large);
+    padding-top: map-get($padding, xxxx_large);
+    padding-bottom: map-get($padding, xxxxxx_large);
+    .sec_01 {
+      margin-top: map-get($margin, xxxxxxxxxx_large);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      img {
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+      }
+      > div {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        strong {
+          @include _subHeader;
+          margin-top: map-get($margin, medium);
+        }
+        aside {
+          @include _text;
+          color: map-get($colors, color_07);
+          display: flex;
+          align-items: center;
+          gap: map-get($gap, medium);
+          button {
+            border: solid 3px gray;
+            width: 120px;
+            height: 23px;
+            border-radius: 10px;
+            position: relative;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.3px;
+            article {
+              position: absolute;
+              background-color: map-get($colors, color_01);
+              width: 56px;
+              height: 100%;
+              top: 0%;
+              border-radius: 6px;
+            }
+            .activeLoan {
+              right: 0%;
+              background-color: rgb(145, 145, 4);
+            }
+            span {
+              font-size: map-get($font_sizes, s_small);
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              margin: 0% 3px;
+              font-weight: map-get($font_width, xxx_large);
+              letter-spacing: 0.3px;
+            }
+            .active {
+              color: green;
+            }
+            .inactive {
+              color: rgb(150, 150, 3);
+            }
+          }
+        }
+      }
+    } // .sec_01 scope ends here
+
+    .sec_02 {
+      margin-top: map-get($margin, xx_large);
+
+      h3 {
+        @include _subHeader;
+      }
+      article {
+        margin-top: map-get($margin, small);
+        border-radius: 10px;
+        padding: map-get($padding, xx_large);
+        box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.2),
+          0px 0px 3px rgba(0, 0, 0, 0.2);
+        display: flex;
+        flex-direction: column;
+        gap: map-get($gap, xx_large);
+        height: 160px;
+        overflow-y: auto;
+
+        div {
+          display: flex;
+          align-items: center;
+          gap: 10px;
+          font-family: inter;
+          font-size: map-get($font_sizes, large);
+          color: map-get($colors, color_05);
+        }
+      }
+    } // .sec_02 scope ends here
+
+    .sec_03 {
+      margin-top: map-get($margin, xxxxx_large);
+      display: flex;
+      flex-direction: column;
+      h3 {
+        @include _subHeader;
+      }
+      article {
+        margin-top: map-get($margin, small);
+        border-radius: 10px;
+        padding: map-get($padding, xx_large);
+        box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.2),
+          0px 0px 3px rgba(0, 0, 0, 0.2);
+        display: flex;
+        flex-direction: column;
+        gap: map-get($gap, xx_large);
+        div {
+          display: flex;
+          justify-content: space-between;
+          p {
+            font-family: inter;
+            font-size: map-get($font_sizes, x_large);
+            color: map-get($colors, color_05);
+          }
+          strong {
+            font-family: roboto;
+            font-weight: map-get($font_width, large);
+          }
+        }
+      }
+    } // .sec_03 scope ends here
+
+    .sec_04 {
+      margin-top: map-get($margin, xxxxx_large);
+      h3 {
+        @include _subHeader;
+      }
+      article {
+        border-radius: 10px;
+        padding: map-get($padding, xx_large);
+        box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.2),
+          0px 0px 3px rgba(0, 0, 0, 0.2);
+        display: flex;
+        flex-direction: column;
+        gap: map-get($gap, large);
+        div {
+          display: flex;
+          justify-content: space-between;
+          p {
+            font-family: inter;
+            font-size: map-get($font_sizes, x_large);
+            color: map-get($colors, color_05);
+          }
+          strong {
+            font-family: roboto;
+            font-weight: map-get($font_width, large);
+          }
+        }
+      }
+    } // .sec_04 scope ends here
+
+    .sec_05 {
+      margin-top: map-get($margin, xxxxx_large);
+      padding-bottom: map-get($padding, xxxxxx_large);
+      border-radius: 10px;
+      padding: map-get($padding, xx_large);
+
+      background-color: map-get($colors, background_color_A);
+      box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.2), 0px 0px 3px rgba(0, 0, 0, 0.2);
+      h3 {
+        @include _subHeader;
+      }
+      article {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        flex-direction: column;
+        gap: map-get($gap, large);
+
+        div {
+          display: flex;
+          align-items: center;
+          gap: 10px;
+          font-family: inter;
+          font-size: map-get($font_sizes, large);
+          color: map-get($colors, color_05);
+          &:nth-child(5) {
+            flex-direction: column;
+            gap: 0px;
+            h3 {
+              color: black;
+              margin-top: map-get($margin, xxx_large);
+            }
+            p {
+              width: 100%;
+            }
+          }
+        }
+      }
+      footer {
+        h3 {
+          margin-top: map-get($margin, x_large);
+        }
+        p {
+          @include _text;
+          color: map-get($colors, color_07);
+          margin-top: -6px;
+        }
+      }
+    } // .sec_05 scope ends here
+
+    .sec_06 {
+    }
+  } // Wrapper scope ends here
+} // Parent_wrapper scope ends here

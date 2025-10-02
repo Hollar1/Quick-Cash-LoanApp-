@@ -1,0 +1,32 @@
+@import "../../../public/styles_props.scss";
+
+.parent_wrapper {
+  .wrapper {
+    margin-top: map-get($margin, xxxxxxxxxxx_large);
+    padding: 0px map-get($padding, x_large);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: calc(100vh - 200px);
+    header {
+      display: flex;
+      flex-direction: column;
+      gap: map-get($gap, x_large);
+      h3 {
+        @include _subHeader;
+      }
+      p {
+        @include _text;
+      }
+    }
+
+    .sec_01 {
+      margin-top: map-get($margin, xx_large);
+      display: flex;
+      width: 100%;
+      flex-direction: column;
+      gap: map-get($gap, xxxxxxxx_large);
+    }
+  }
+}

@@ -1,0 +1,39 @@
+@import "../../../public/styles_props.scss";
+.parent_wrapper {
+  background-color: map-get($colors, background_color_B);
+  height: 100%;
+  min-height: 100vh;
+  .wrapper {
+    margin-top: map-get($margin, xxxxxxxxxxx_large);
+    padding: map-get($padding, xxx_large);
+    display: flex;
+    flex-direction: column;
+    gap: map-get($gap, xx_large);
+    section {
+      display: flex;
+      justify-content: space-between;
+      background-color: white;
+      padding: map-get($padding, xx_large);
+      border-radius: 8px;
+      align-items: center;
+      box-shadow: 0px 0px 1px rgba(0, 0, 0, 0.1), 0px 0px 3px rgba(0, 0, 0, 0.1);
+      strong {
+        @include _subHeader;
+      }
+      p {
+        @include _text;
+      }
+      button {
+        width: 70px;
+        height: 22px;
+        border: none;
+        border-radius: 7px;
+        background-color: map-get($colors, color_04);
+        color: white;
+        font-size: map-get($font_sizes, medium);
+        font-weight: map-get($font_width, x_large);
+        letter-spacing: 0.3px;
+      }
+    } // Section scope ends here
+  } // Wrapper scope ends here
+} // Parent_wrapper scope ends here

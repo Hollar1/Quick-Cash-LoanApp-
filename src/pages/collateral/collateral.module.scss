@@ -1,0 +1,96 @@
+@import "../../../public/styles_props.scss";
+.parent_wrapper {
+  position: relative;
+  z-index: 100;
+  height: 100vh;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: map-get($colors, background_color_A);
+  .wrapper {
+    margin-top: 60px;
+    background-color: map-get($colors, background_color_A);
+    padding: 0px map-get($padding, xxx_large);
+    padding-bottom: map-get($padding, xxxxx_large);
+    // width: 100%;
+    // min-height: 100vh;
+    header {
+      padding-top: map-get($padding, xx_large);
+      display: flex;
+      flex-direction: column;
+      gap: map-get($gap, x_large);
+      h3 {
+        @include _header;
+      }
+      p {
+        @include _text;
+      }
+    } // header scope ends here
+
+    .sec_01 {
+      margin-top: map-get($margin, xxxxxx_large);
+      display: flex;
+      flex-direction: column;
+      gap: map-get($gap, xxxx_large);
+      justify-content: center;
+      article {
+        display: flex;
+        align-items: center;
+        gap: map-get($gap, xxxx_large);
+        background-color: white;
+        padding: 10px 20px;
+        border-radius: 10px;
+
+        div {
+          display: flex;
+          flex-direction: column;
+          gap: map-get($gap, small);
+
+          strong {
+            font-family: roboto;
+            font-size: map-get($font_sizes, xx_large);
+          }
+          p {
+            font-family: inter;
+            font-size: map-get($font_sizes, x_large);
+            color: map-get($colors, color_05);
+          }
+        }
+      }
+    } // .sec_01 scope ends
+
+    .sec_02 {
+      margin-top: map-get($margin, xxxxxxxxx_large);
+      h3 {
+        @include _subHeader;
+      }
+      ul {
+        padding: map-get($padding, x_large);
+        li {
+          @include _text;
+        }
+      }
+    } // .sec_02 scope ends
+
+    .sec_03 {
+      margin-top: map-get($margin, xxxxxxx_large);
+      display: flex;
+      flex-direction: column;
+      gap: map-get($gap, x_large);
+      h3 {
+        @include _subHeader;
+      }
+      p {
+        font-family: inter;
+        font-size: map-get($font_sizes, x_large);
+        color: map-get($colors, color_05);
+      }
+    } // .sec_03 scope ends
+
+    .sec_04 {
+      margin-top: map-get($margin, xxxxxxx_large);
+      padding-bottom: map-get($padding, xxxxxxx_large);
+    } // .sec_04 scope ends
+  } // Wrapper scope ends here
+} // Parent_wrapper scope ends here

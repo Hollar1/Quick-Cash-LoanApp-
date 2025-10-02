@@ -1,0 +1,37 @@
+@import "../../../public/styles_props.scss";
+
+.parent_wrapper {
+  label {
+    display: flex;
+    flex-direction: column;
+    font-size: map-get($font_sizes, x_large);
+    font-family: roboto;
+    font-weight: map-get($font_width, xx_large);
+    color: map-get($colors, color_07);
+    letter-spacing: 0.3px;
+  }
+  div {
+    border: solid 0.3px map-get($colors, color_07);
+    color: map-get($colors, color_05);
+    border-radius: 8px;
+    height: 45px;
+    background-color: map-get($colors, background_color_A);
+    margin-top: map-get($margin, small);
+    padding-inline-start: 10px;
+    padding-right: map-get($padding, x_large);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    &:focus-within {
+      border: solid 1.5px #0884c2;
+    }
+    input {
+      width: 90%;
+      height: 95%;
+      background-color: transparent;
+      border: none;
+      outline: none;
+      font-size: map-get($font_sizes, xx_large);
+    }
+  }
+}

@@ -1,0 +1,81 @@
+@import "../../../public//styles_props.scss";
+.parent_wrapper {
+  .wrapper {
+    margin-top: map-get($margin, xxxxxxxxxx_large);
+    padding: 0% map-get($padding, xx_large);
+    width: 100%;
+    overflow: auto;
+    height: 100%;
+    min-height: 100vh;
+    margin-bottom: map-get($margin, xxxx_large);
+
+    .sec_01 {
+      top: map-get($margin, xxxxxxxxxxx_large);
+      width: 100%;
+      left: 0%;
+      position: fixed;
+      height: 2%;
+      display: flex;
+      align-items: center;
+      background-color: map-get($colors, color_08);
+      aside {
+        position: absolute;
+        background-color: map-get($colors, color_04);
+        width: 12%;
+        height: 100%;
+        top: 0%;
+        left: 0%;
+      }
+      div {
+        position: absolute;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        right: 0.5%;
+        font-size: map-get($font_sizes, medium);
+        letter-spacing: 0.3px;
+      }
+      .div_completed {
+        color: white;
+      }
+    }
+    .sec_02 {
+      margin-top: map-get($margin, xxxxxxxxx_large);
+      h3 {
+        @include _subHeader;
+      }
+    }
+    // .sec_02 scope ends here
+    .sec_03 {
+      margin-top: map-get($margin, xxxxxxxx_large);
+      h3 {
+        @include _subHeader;
+        margin-bottom: map-get($margin, large);
+      }
+      article {
+        display: flex;
+        flex-direction: column;
+        gap: map-get($gap, xxx_large);
+        div {
+          .div_A {
+            width: 100%;
+            padding-right: 0%;
+          }
+          width: 100%;
+          &:nth-child(5) {
+            display: flex !important;
+            gap: map-get($gap, x_large);
+            width: 100%;
+            .input {
+              font-size: 14px;
+            }
+          }
+          &:nth-child(6) {
+            margin-top: map-get($margin, xx_large);
+          }
+        }
+      }
+    } // .sec_03 scope ends here
+  } // Wrapper scope ends here
+} // Parent_wrapper scope ends here

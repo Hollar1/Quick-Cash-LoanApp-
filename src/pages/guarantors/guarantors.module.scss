@@ -1,0 +1,43 @@
+@import "../../../public/styles_props.scss";
+.parent_wrapper {
+  .wrapper {
+    margin-top: map-get($margin, xxxxxxxxxxx_large);
+    padding: 0px map-get($padding, xxx_large);
+    display: flex;
+    flex-direction: column;
+    gap: map-get($gap, xxx_large);
+    .sec_01 {
+      width: 100%;
+      article {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: map-get($gap, x_large);
+      }
+      h3 {
+        @include _subHeader;
+        margin-top: map-get($margin, x_large);
+        margin-bottom: map-get($margin, small);
+      }
+    }
+    .button {
+      width: 100%;
+      display: flex;
+     
+      button {
+        margin-left: auto;
+        padding: 3px 15px;
+        font-size: map-get($font_sizes, large);
+        font-weight: map-get($font_width, x_large);
+        color: map-get($colors, color_10);
+        border-radius: 8px;
+        border: solid 2px map-get($colors, color_11);
+        letter-spacing: 0.3px;
+      }
+   
+    }
+    nav{
+      padding:15px;
+    }
+  } // Wrapper scope ends here
+} // Parent_wrapper scope ends here

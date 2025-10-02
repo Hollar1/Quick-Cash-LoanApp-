@@ -1,0 +1,150 @@
+@import "../../../public/styles_props.scss";
+.parent_wrapper {
+  .wrapper {
+    margin-top: map-get($margin, xxxxxxx_large);
+    padding: 0px map-get($padding, xx_large);
+    margin-bottom: map-get($margin, xxxxxxx_large);
+    .sec_01 {
+      margin-top: 75px;
+      h3 {
+        @include _subHeader;
+        color: map-get($colors, color_04);
+        letter-spacing: 0.3px;
+        margin-bottom: map-get($margin, small);
+      }
+      article {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: map-get($gap, xxx_large);
+        div {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          background-color: map-get($colors, background_color_B);
+          padding: map-get($padding, xx_large) 0px;
+          display: flex;
+          flex-direction: column;
+          gap: 2px;
+          p {
+            @include _text;
+            color: map-get($colors, color_05);
+            font-weight: map-get($font_width, large);
+          }
+          strong {
+            font-family: roboto;
+            font-weight: map-get($font_width, x_large);
+            letter-spacing: 0.3px;
+          }
+        }
+      }
+    } // .sec_01 scope ends here
+
+    .sec_02 {
+      margin-top: map-get($margin, xx_large);
+      width: 100%;
+      display: flex;
+      background-color: map-get($colors, background_color_B);
+      height: 30px;
+      @include _text;
+      color: map-get($colors, color_05);
+      font-weight: map-get($font_width, large);
+      justify-content: space-between;
+      padding: map-get($padding, x_large);
+      align-items: center;
+
+      div {
+        display: flex;
+        background-color: map-get($colors, background_color_B);
+        height: 30px;
+        @include _text;
+        color: map-get($colors, color_05);
+        font-weight: map-get($font_width, large);
+        justify-content: center;
+        align-items: center;
+        gap: 3px;
+      }
+      button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: map-get($gap, large);
+        border: none;
+        background-color: map-get($colors, color_04);
+        color: white;
+        width: 22%;
+        height: 22px;
+        border-radius: 8px;
+        font-family: roboto;
+        font-weight: map-get($font_width, xx_large);
+        font-size: map-get($font_sizes, medium);
+      }
+    }
+    .sec_03 {
+      margin-top: map-get($margin, xxxxx_large);
+      h3 {
+        @include _subHeader;
+        color: map-get($colors, color_04);
+        letter-spacing: 0.3px;
+        margin-bottom: map-get($margin, small);
+      }
+      article {
+        table {
+          width: 100%;
+          border: solid 0.5px map-get($colors, color_05);
+          border-collapse: collapse;
+          thead,
+          th {
+            font-family: roboto;
+            font-weight: map-get($font_width, medium);
+            font-size: map-get($font_sizes, x_large);
+            background-color: map-get($colors, background_color_B);
+            border: solid 0.5px map-get($colors, color_05);
+            padding: map-get($padding, medium);
+          }
+          tr {
+            td {
+              border: solid 0.5px map-get($colors, color_05);
+              text-align: center;
+              font-family: inter;
+              font-size: map-get($font_sizes, large);
+              color: map-get($colors, color_05);
+              font-weight: map-get($font_width, medium);
+              padding: map-get($padding, medium) 0px;
+              &:first-child {
+                text-align: left !important;
+                padding-left: 1.5%;
+                position: relative;
+                div {
+                  position: absolute;
+                  width: 15%;
+                  height: 100%;
+                  top: 0%;
+                  right: 0%;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  font-size: 18px;
+                  color: map-get($colors, color_04);
+                  color: rgb(3, 3, 159);
+                }
+              }
+            }
+          }
+        }
+      }
+    } // .sec_01 scope ends here
+    .sec_04 {
+      margin-top: map-get($margin, xxxxx_large);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: inter;
+      font-style: italic;
+      color: map-get($colors, color_07);
+      font-weight: map-get($font_width, x_large);
+      letter-spacing: 0.3px;
+      font-size: map-get($font_sizes, x_large);
+      padding-bottom: map-get($margin, xxx_large);
+    }
+  } // Wrapper scope ends here
+} // Parent_wrapper scope ends here

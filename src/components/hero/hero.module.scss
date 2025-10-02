@@ -1,0 +1,48 @@
+@import "../../../public/styles_props.scss";
+
+.parent_wrapper {
+  .wrapper {
+    height: 330px;
+    width: 100%;
+    background-image: url("../../assets/images/hero_image.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+
+    .sec_01 {
+      background: linear-gradient(rgba(0, 0, 0, 0.1) 20%, rgba(0, 0, 0, 0.7));
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: end;
+      gap: map-get($gap, medium);
+      padding: 0px map-get($padding, x_large);
+      padding-bottom: map-get($padding, x_large);
+
+      h1 {
+        font-family: roboto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: white;
+      }
+      p {
+        color: white;
+        font-family: inter;
+        font-weight: map-get($font_width, medium);
+        text-align: center;
+      }
+      div {
+        width: 90%;
+
+        margin-top: map-get($margin, medium);
+        margin-left: auto;
+        margin-right: auto;
+        button {
+        }
+      }
+    } // .sec_01 scope ends here
+  } // Wrapper scope ends here
+} // Parent_wrapper scope ends here

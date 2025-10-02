@@ -1,0 +1,19 @@
+@import "../../../public/styles_props.scss";
+.wrapper {
+  width: 100%;
+  button {
+    width: 100%;
+    padding: 12px 20px;
+    background-color: map-get($colors, color_01);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-family: inter;
+    font-weight: map-get($font_width, xx_large);
+    font-size: map-get($font_sizes, xx_large);
+    letter-spacing: 0.3px;
+    &:active {
+      background-color: map-get($colors, color_02);
+    }
+  }
+}
